@@ -5,15 +5,10 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/sara-darwish-b62480320"><img src="https://img.shields.io/badge/LinkedIn-Sara%20Darwish-6366f1?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:saradarwish667@gmail.com"><img src="https://img.shields.io/badge/Email-saradarwish667-a855f7?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <img src="https://img.shields.io/badge/GPA-3.84%20·%20High%20Distinction-22d3ee?style=for-the-badge" alt="GPA 3.84">
+  <img src="https://img.shields.io/badge/GPA-3.84%20·%20High%20Distinction-22d3ee?style=for-the-badge">
 </p>
 
-I'm a Computer Engineering student at the **Lebanese American University** and a **Logic Design Teaching Assistant**.
-I like working at every layer of a system, from analog circuits and logic gates to microcontroller assembly, C++, databases and deep learning.
-My main focus is **AI and computer vision** for problems people actually face, like personal safety and medical imaging.
-
----
-
+\
 ## Software projects
 
 <table>
