@@ -47,12 +47,20 @@ My main focus is **AI and computer vision** for problems people actually face, l
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://github.com/sara-darwishh/lebanon-water-stress"><img src="assets/water.jpg" alt="Lebanon water stress model comparison" width="100%"></a>
+      <h3><a href="https://github.com/sara-darwishh/lebanon-water-stress">Lebanon Water Stress</a></h3>
+      Predicts next-month water stress across Lebanon from ERA5 climate and soil data, with a strict time-based split. The selected Decision Tree reached <b>76.4% recall</b> on 2023–2024.
+      <br><br><code>Python</code> <code>scikit-learn</code> <code>xarray</code> <code>GeoPandas</code>
+    </td>
+    <td width="50%" valign="top">
       <a href="https://github.com/AyaSAbd/MRI-tumor-detection"><img src="assets/mri.jpg" alt="Brain tumor detection on MRI" width="100%"></a>
       <h3><a href="https://github.com/AyaSAbd/MRI-tumor-detection">Brain Tumor Detection</a></h3>
       Detects and locates tumors in brain MRI scans. Compared Faster R-CNN, YOLOv5 and ResNet models and chose the one with <b>94.38% recall</b>, because missing a tumor costs most.
       <br><br><code>PyTorch</code> <code>ResNet</code> <code>YOLOv5</code> <code>Transfer learning</code>
     </td>
-    <td width="50%" valign="top">
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
       <h3>Hardware builds</h3>
       <img src="assets/pulse.jpg" alt="Heart pulse monitor on a breadboard" width="32%"> <img src="assets/attendance.jpg" alt="Smart attendance system on a breadboard" width="32%"> <img src="assets/mco.jpg" alt="HCS12 program flowchart" width="32%">
       <br><br>
