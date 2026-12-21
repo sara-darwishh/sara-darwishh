@@ -8,7 +8,6 @@
   <img src="https://img.shields.io/badge/GPA-3.84%20·%20High%20Distinction-22d3ee?style=for-the-badge">
 </p>
 
-\
 ## Software projects
 
 <table>
