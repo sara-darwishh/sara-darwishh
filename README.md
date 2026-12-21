@@ -103,9 +103,6 @@ My main focus is **AI and computer vision** for problems people actually face, l
 | **Dean's Distinguished List · LIFE Scholar** | Every semester since 2024 |
 | **LebNet Tech Fellow** | Technology and Leadership Fellowship · 2025 |
 
-## Giving back
-
-Teaching Assistant for Logic Design at LAU · free online English courses for girls in Afghanistan · typing school books for braille with the Youth Association of the Blind · aid for displaced families with Offre Joie · Lebanese Red Cross trainee.
 
 ---
 
