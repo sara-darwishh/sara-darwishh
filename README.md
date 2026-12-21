@@ -41,18 +41,16 @@
   </tr>
 </table>
 
-<div align="center">
-<table width="50%">
+<table>
   <tr>
-    <td width="100%" valign="top">
-      <a href="https://github.com/sara-darwishh/Middle-East-Travel-System-Database"><img src="assets/safar.jpg" alt="SAFAR traveler portal" width="100%"></a>
+    <td valign="top">
+      <a href="https://github.com/sara-darwishh/Middle-East-Travel-System-Database"><img src="assets/safar.jpg" alt="SAFAR traveler portal" width="48%" align="left" hspace="12"></a>
       <h3><a href="https://github.com/sara-darwishh/Middle-East-Travel-System-Database">SAFAR</a></h3>
-      A Middle East travel planner on <b>MariaDB</b>: 17 tables, 33 queries, triggers, stored procedures and role-based security, with a Python desktop app for travelers and staff.
+      A Middle East travel planner on <b>MariaDB</b>: 17 tables, 33 queries, triggers, stored procedures and role-based security, with a Python desktop app where travelers book trips and agency staff manage them.
       <br><br><code>MariaDB</code> <code>SQL</code> <code>Python</code> <code>Tkinter</code>
     </td>
   </tr>
 </table>
-</div>
 
 ## Tools I use
 
