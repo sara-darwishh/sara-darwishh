@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Sara Darwish, Computer Engineering student, AI and computer vision">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b0820"/>
+      <stop offset="0.55" stop-color="#151040"/>
+      <stop offset="1" stop-color="#07051a"/>
+    </linearGradient>
+    <radialGradient id="g1" cx="0.12" cy="0.2" r="0.5"><stop offset="0" stop-color="#6366f1" stop-opacity=".45"/><stop offset="1" stop-color="#6366f1" stop-opacity="0"/></radialGradient>
+    <radialGradient id="g2" cx="0.92" cy="0.8" r="0.5"><stop offset="0" stop-color="#22d3ee" stop-opacity=".22"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></radialGradient>
+    <linearGradient id="tx" x1="0" x2="1"><stop offset="0" stop-color="#818cf8"/><stop offset="1" stop-color="#c084fc"/></linearGradient>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#ffffff" stroke-opacity=".05"/></pattern>
+    <style>
+      .tr{fill:none;stroke:#3b3580;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+      .pk{fill:none;stroke:#c084fc;stroke-width:3;stroke-linecap:round;stroke-dasharray:18 600;animation:run 4s linear infinite}
+      .pk.c{stroke:#22d3ee;animation-duration:5s}
+      .pad{fill:#0b0820;stroke:#a78bfa;stroke-width:2}
+      @keyframes run{from{stroke-dashoffset:618}to{stroke-dashoffset:0}}
+      @keyframes blink{50%{opacity:.25}}
+      .led{animation:blink 1.6s ease-in-out infinite}
+      .h{font:800 64px 'Segoe UI',Poppins,Helvetica,Arial,sans-serif;fill:url(#tx)}
+      .s{font:500 24px 'Segoe UI',Poppins,Helvetica,Arial,sans-serif;fill:#e4dfff}
+      .m{font:500 16px Consolas,'JetBrains Mono',monospace;fill:#a8a3c7}
+      @media (prefers-reduced-motion:reduce){.pk,.led{animation:none}}
+    </style>
+  </defs>
+  <rect width="1200" height="300" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="300" rx="18" fill="url(#g1)"/>
+  <rect width="1200" height="300" rx="18" fill="url(#g2)"/>
+  <rect width="1200" height="300" rx="18" fill="url(#grid)"/>
+
+  <!-- circuit traces on the right -->
+  <g>
+    <path class="tr" d="M1200 60H1080L1040 100H980"/><path class="pk" d="M1200 60H1080L1040 100H980"/>
+    <path class="tr" d="M1200 150H1110L1070 190H980"/><path class="pk c" d="M1200 150H1110L1070 190H980" style="animation-delay:-1.5s"/>
+    <path class="tr" d="M1200 245H1050L1020 215H980"/><path class="pk" d="M1200 245H1050L1020 215H980" style="animation-delay:-2.6s"/>
+    <path class="tr" d="M900 0V40L930 70"/><path class="pk c" d="M900 0V40L930 70" style="animation-delay:-.8s"/>
+    <path class="tr" d="M880 300V260L920 230"/><path class="pk" d="M880 300V260L920 230" style="animation-delay:-3.2s"/>
+    <rect x="900" y="70" width="90" height="160" rx="12" fill="#17134a" stroke="#6d5fd6" stroke-width="2"/>
+    <g fill="#7c7aa8"><rect x="892" y="92" width="8" height="8"/><rect x="892" y="122" width="8" height="8"/><rect x="892" y="152" width="8" height="8"/><rect x="892" y="182" width="8" height="8"/><rect x="990" y="92" width="8" height="8"/><rect x="990" y="122" width="8" height="8"/><rect x="990" y="152" width="8" height="8"/><rect x="990" y="182" width="8" height="8"/></g>
+    <text x="945" y="160" text-anchor="middle" font-family="Segoe UI,Poppins,Arial" font-weight="800" font-size="34" fill="#eeeaff">SD</text>
+    <circle cx="920" cy="88" r="5" fill="#ff4d6d" class="led"/>
+    <circle cx="980" cy="100" r="5" class="pad"/><circle cx="980" cy="190" r="5" class="pad"/><circle cx="980" cy="215" r="5" class="pad"/>
+  </g>
+
+  <text x="60" y="118" class="h">Sara Darwish</text>
+  <text x="62" y="162" class="s">Computer Engineering @ LAU  ·  AI &amp; Computer Vision  ·  Hardware</text>
+  <text x="62" y="212" class="m">from op-amps and flip-flops  →  to assembly, C++ and deep learning</text>
+  <rect x="62" y="236" width="150" height="4" rx="2" fill="url(#tx)"/>
+</svg>
