@@ -19,37 +19,40 @@
       <br><br><code>Python</code> <code>scikit-learn</code> <code>pandas</code> <code>Jupyter</code>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/sara-darwishh/Smart-Exam-Scheduling"><img src="assets/exam.jpg" alt="SmartExam Studio dashboard" width="100%"></a>
-      <h3><a href="https://github.com/sara-darwishh/Smart-Exam-Scheduling">SmartExam Studio</a></h3>
-      Clash-free university exam timetables with <b>greedy graph coloring</b>: exams are vertices, shared students are edges, colors are time slots. Qt Quick desktop app with 48 tests.
-      <br><br><code>C++17</code> <code>Qt 6 / QML</code> <code>CMake</code> <code>JSON</code>
+      <a href="https://github.com/sara-darwishh/Brain-Tumor-Detection-MRI"><img src="assets/mri.jpg" alt="Brain tumor detection on MRI" width="100%"></a>
+      <h3><a href="https://github.com/sara-darwishh/Brain-Tumor-Detection-MRI">Brain Tumor Detection</a></h3>
+      ResNet-18 that finds and boxes tumors in brain MRI slices. Built around recall, since missing a tumor costs most: <b>94.38% recall</b> in the course experiments, now rebuilt with a by-scan split and 12 tests.
+      <br><br><code>PyTorch</code> <code>ResNet-18</code> <code>Transfer learning</code> <code>pytest</code>
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/sara-darwishh/Middle-East-Travel-System-Database"><img src="assets/safar.jpg" alt="SAFAR traveler portal" width="100%"></a>
-      <h3><a href="https://github.com/sara-darwishh/Middle-East-Travel-System-Database">SAFAR</a></h3>
-      A Middle East travel planner on <b>MariaDB</b>: ER design, SQL triggers for the business rules, and a Python desktop app with traveler and staff portals.
-      <br><br><code>MariaDB</code> <code>SQL</code> <code>Python</code> <code>Tkinter</code>
-    </td>
     <td width="50%" valign="top">
       <a href="https://github.com/sara-darwishh/lebanon-water-stress"><img src="assets/water.jpg" alt="Lebanon water stress model comparison" width="100%"></a>
       <h3><a href="https://github.com/sara-darwishh/lebanon-water-stress">Lebanon Water Stress</a></h3>
       Predicts next-month water stress across Lebanon from ERA5 climate and soil data, with a strict time-based split. The selected Decision Tree reached <b>76.4% recall</b> on 2023–2024.
       <br><br><code>Python</code> <code>scikit-learn</code> <code>xarray</code> <code>GeoPandas</code>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/sara-darwishh/Brain-Tumor-Detection-MRI"><img src="assets/mri.jpg" alt="Brain tumor detection on MRI" width="100%"></a>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/sara-darwishh/Brain-Tumor-Detection-MRI">Brain Tumor Detection</a></h3>
-      Detects and locates tumors in brain MRI scans. Compared YOLOv5, a CNN and four ResNet models and chose the one with <b>94.38% recall</b>, because missing a tumor costs most.
-      <br><br><code>PyTorch</code> <code>ResNet</code> <code>YOLOv5</code> <code>Transfer learning</code>
+      <a href="https://github.com/sara-darwishh/Smart-Exam-Scheduling"><img src="assets/exam.jpg" alt="SmartExam Studio dashboard" width="100%"></a>
+      <h3><a href="https://github.com/sara-darwishh/Smart-Exam-Scheduling">SmartExam Studio</a></h3>
+      Clash-free university exam timetables with <b>greedy graph coloring</b>: exams are vertices, shared students are edges, colors are time slots. Qt Quick desktop app with 48 tests.
+      <br><br><code>C++17</code> <code>Qt 6 / QML</code> <code>CMake</code> <code>JSON</code>
     </td>
   </tr>
 </table>
+
+<div align="center">
+<table width="50%">
+  <tr>
+    <td width="100%" valign="top">
+      <a href="https://github.com/sara-darwishh/Middle-East-Travel-System-Database"><img src="assets/safar.jpg" alt="SAFAR traveler portal" width="100%"></a>
+      <h3><a href="https://github.com/sara-darwishh/Middle-East-Travel-System-Database">SAFAR</a></h3>
+      A Middle East travel planner on <b>MariaDB</b>: 17 tables, 33 queries, triggers, stored procedures and role-based security, with a Python desktop app for travelers and staff.
+      <br><br><code>MariaDB</code> <code>SQL</code> <code>Python</code> <code>Tkinter</code>
+    </td>
+  </tr>
+</table>
+</div>
 
 ## Tools I use
 
