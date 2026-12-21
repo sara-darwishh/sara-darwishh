@@ -86,18 +86,4 @@
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git">
 </p>
 
-## Recognition
-
-| Award | Details |
-|---|---|
-| **Guinness World Record holder** | Kanz × Saudi Ministry of Human Resources and Social Development, AI lesson · 2026 |
-| **2nd place, IEEE WIE Big Idea Pitch Competition** | Only Lebanese finalist team, with HIMAYA |
-| **3rd place, Lebanon Youth Entrepreneurship Challenge** | National competition · 2026 |
-| **Machine Learning Specialization** | DeepLearning.AI and Stanford Online · 2026 |
-| **Dean's Distinguished List · LIFE Scholar** | Every semester since 2024 |
-| **LebNet Tech Fellow** | Technology and Leadership Fellowship · 2025 |
-
-
----
-
 <p align="center">Let's connect on <a href="https://www.linkedin.com/in/sara-darwish-b62480320"><b>LinkedIn</b></a> or at <b>saradarwish667@gmail.com</b></p>
