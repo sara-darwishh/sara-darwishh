@@ -34,13 +34,7 @@
     </td>
     <td width="50%" valign="top">
       <img src="assets/himaya.jpg" alt="HIMAYA wearable safety device" width="100%">
-      <h3>HIMAYA</h3>
-      A wearable, AI-powered safety device against harassment: voice-triggered alerts, live GPS location and a Raspberry Pi camera. <b>2nd place, IEEE Women in Engineering.</b>
-      <br><br><code>AI</code> <code>Voice recognition</code> <code>Raspberry Pi</code> <code>GPS</code>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
+   
       <a href="https://github.com/sara-darwishh/lebanon-water-stress"><img src="assets/water.jpg" alt="Lebanon water stress model comparison" width="100%"></a>
       <h3><a href="https://github.com/sara-darwishh/lebanon-water-stress">Lebanon Water Stress</a></h3>
       Predicts next-month water stress across Lebanon from ERA5 climate and soil data, with a strict time-based split. The selected Decision Tree reached <b>76.4% recall</b> on 2023–2024.
