@@ -21,7 +21,7 @@
     <td width="50%" valign="top">
       <a href="https://github.com/sara-darwishh/Brain-Tumor-Detection-MRI"><img src="assets/mri.jpg" alt="Brain tumor detection on MRI" width="100%"></a>
       <h3><a href="https://github.com/sara-darwishh/Brain-Tumor-Detection-MRI">Brain Tumor Detection</a></h3>
-      ResNet-18 that finds and boxes tumors in brain MRI slices. Built around recall, since missing a tumor costs most: <b>94.38% recall</b> in the course experiments, now rebuilt with a by-scan split and 12 tests.
+      ResNet-18 that finds and boxes tumors in brain MRI slices. Built around recall, since missing a tumor costs most: <b>94.38% recall</b> in its first version, now rebuilt with a by-scan split and 12 tests.
       <br><br><code>PyTorch</code> <code>ResNet-18</code> <code>Transfer learning</code> <code>pytest</code>
     </td>
   </tr>
