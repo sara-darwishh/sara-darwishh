@@ -12,6 +12,17 @@
 
 <table>
   <tr>
+    <td valign="top">
+      <a href="https://github.com/sara-darwishh/LAU-Academic-Assistant"><img src="assets/lau-assistant.jpg" alt="LAU Academic Assistant marking the proof of an answer in the official rule" width="48%" align="left" hspace="12"></a>
+      <h3><a href="https://github.com/sara-darwishh/LAU-Academic-Assistant">LAU Academic Assistant</a></h3>
+      An unofficial AI assistant that answers from LAU's course-repeat rules and <b>marks the exact words that prove it</b>. If a claim fails its checks, the answer is blocked. An agent plans repeats, but plain code does the GPA math, so the model cannot invent a number.
+      <br><br><code>RAG</code> <code>LLM agents</code> <code>LLM evaluation</code> <code>Python</code> <code>FastAPI</code> <code>React</code> <code>TypeScript</code> <code>Docker</code>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/sara-darwishh/FraudShield-Credit-Card-Fraud-Detection"><img src="assets/fraudshield.jpg" alt="FraudShield model comparison" width="100%"></a>
       <h3><a href="https://github.com/sara-darwishh/FraudShield-Credit-Card-Fraud-Detection">FraudShield</a></h3>
@@ -64,6 +75,9 @@
   <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" alt="TensorFlow">
   <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn">
   <img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="pandas">
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI">
+  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=white" alt="React">
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
   <img src="https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white" alt="MariaDB">
   <img src="https://img.shields.io/badge/Qt-41CD52?style=flat-square&logo=qt&logoColor=white" alt="Qt">
   <img src="https://img.shields.io/badge/Raspberry%20Pi-A22846?style=flat-square&logo=raspberrypi&logoColor=white" alt="Raspberry Pi">
