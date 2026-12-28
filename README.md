@@ -15,7 +15,7 @@
     <td valign="top">
       <a href="https://github.com/sara-darwishh/LAU-Academic-Assistant"><img src="assets/lau-assistant.jpg" alt="LAU Academic Assistant marking the proof of an answer in the official rule" width="48%" align="left" hspace="12"></a>
       <h3><a href="https://github.com/sara-darwishh/LAU-Academic-Assistant">LAU Academic Assistant</a></h3>
-      An unofficial AI assistant that answers from LAU's course-repeat rules and <b>marks the exact words that prove it</b>. If a claim fails its checks, the answer is blocked. An agent plans repeats, but plain code does the GPA math, so the model cannot invent a number.
+      An unofficial AI assistant that answers from 47 LAU rules on repeating courses, changing major, transferring credits, scholarships and financial aid, and <b>marks the exact words that prove it</b>. If a claim fails its checks, the answer is blocked. An agent plans repeats, but plain code does the GPA math, so the model cannot invent a number.
       <br><br><code>RAG</code> <code>LLM agents</code> <code>LLM evaluation</code> <code>Python</code> <code>FastAPI</code> <code>React</code> <code>TypeScript</code> <code>Docker</code>
     </td>
   </tr>
