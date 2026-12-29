@@ -2,12 +2,6 @@
   <img src="assets/banner.svg" alt="Sara Darwish, Computer Engineering student at LAU, AI and software engineering" width="100%">
 </p>
 
-I'm a Computer Engineering student at the Lebanese American University (LAU), graduating in spring 2028. I build AI applications and test how far they can be trusted: retrieval, LLM agents, evaluation, and the software around them.
-
-Looking for a summer 2027 internship in AI engineering, LLM applications or software engineering.
-
-**[LinkedIn](https://www.linkedin.com/in/sara-darwish-b62480320)** · **[Portfolio](https://sara-darwishh.github.io)**
-
 ## Featured: LAU Academic Assistant
 
 <a href="https://github.com/sara-darwishh/LAU-Academic-Assistant"><img src="assets/lau-assistant.jpg" alt="An answer about changing major, with the words that prove it marked in the rule" width="100%"></a>
