@@ -63,6 +63,36 @@
   </tr>
 </table>
 
+## Hardware projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/sara-darwishh/Smart-Classroom-Attendance-System"><img src="assets/attendance.jpg" alt="Smart classroom attendance system on a breadboard" width="100%"></a>
+      <h3><a href="https://github.com/sara-darwishh/Smart-Classroom-Attendance-System">Smart Classroom Attendance</a></h3>
+      <b>Team project.</b> Counts students in and out and controls the door using only digital logic: a <b>4-state machine</b>, an up/down counter and a 555 timer clock. Designed in Quartus and built on a breadboard, with no microcontroller.
+      <br><br><code>Digital logic</code> <code>FSM</code> <code>Quartus II</code> <code>74-series ICs</code>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/sara-darwishh/Heart-Pulse-Monitoring-System"><img src="assets/heart-pulse.jpg" alt="Heart pulse monitoring circuit on a breadboard" width="100%"></a>
+      <h3><a href="https://github.com/sara-darwishh/Heart-Pulse-Monitoring-System">Heart Pulse Monitor</a></h3>
+      <b>Team project.</b> Analog circuit that <b>amplifies a fingertip light signal 48 times</b>, filters it and turns it into LED pulses and a buzzer alarm. I worked on building, testing and debugging the hardware.
+      <br><br><code>Op-amps</code> <code>Analog filters</code> <code>LTspice</code> <code>PPG</code>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td valign="top">
+      <a href="https://github.com/sara-darwishh/HCS12-Password-Protected-Multitasking"><img src="assets/hcs12.jpg" alt="Task schedule driven by timer interrupts" width="48%" align="left" hspace="12"></a>
+      <h3><a href="https://github.com/sara-darwishh/HCS12-Password-Protected-Multitasking">HCS12 Multitasking</a></h3>
+      <b>Team project.</b> Password-protected assembly program for the MC9S12DT256 microcontroller. A <b>500 ms timer interrupt</b> switches between LED, light sensor and LCD tasks, and a push button ends the program at any time.
+      <br><br><code>HCS12 Assembly</code> <code>Interrupts</code> <code>SPI</code> <code>ADC</code> <code>CodeWarrior</code>
+    </td>
+  </tr>
+</table>
+
 ## Tools I use
 
 <p>
